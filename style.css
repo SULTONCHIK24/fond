@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration:none ;
+}
+.chegara{
+    width: 1440px;
+height: 1508px;
+
+
+}
+.bosh {
+  max-width: 1440px;
+  height: 70px;
+  background: #282829;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  font-family: HORIZONTAL;
+}
+.box1x{
+    
+    max-width: 1240px;
+max-height: 852px;
+margin: 100px 100px;
+display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.minibox{
+    border-radius: 30px;
+    max-width: 393px;
+    max-height: 396px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+    font-size: 14px;
+    justify-content: center;
+    font-family: VERTICAL;
+}
